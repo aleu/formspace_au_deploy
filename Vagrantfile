@@ -143,7 +143,6 @@ Vagrant.configure("2") do |config|
     fi
 
     chown vagrant:vagrant "$MOUNT_POINT"
-    chown vagrant:vagrant "$MOUNT_POINT/groups" "$MOUNT_POINT/models" "$MOUNT_POINT/.users"
     echo "Mounted persistent data disk at $MOUNT_POINT (UUID=$UUID)."
   SHELL
   # Normalize Windows line endings before sending the script to the guest shell.
