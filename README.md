@@ -1,7 +1,7 @@
 ﻿
-﻿# Formspace AU Deployment
+# formspace_au deployment
 
-This repository creates a VirtualBox VM for the Formspace AU full-stack application using Vagrant.
+This repository creates a VM for the formspace_au full-stack application using Vagrant.
 
 ## Agreement
 
